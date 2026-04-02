@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Jesus Daniel Sanchez Rueda - Hoja de Vida</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+@page { size: A4; margin: 0; }
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+    background: #ffffff;
+    width: 210mm;
+    height: 296mm;
+    margin: 0 auto;
+    padding: 18px 30px;
+    font-size: 8.5px;
+    line-height: 1.38;
+    overflow: hidden;
+}
+a { color: #1a1a1a; text-decoration: none; }
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #1a1a1a;
+}
+.header-left h1 { font-size: 18px; font-weight: 700; letter-spacing: -1px; margin-bottom: 2px; }
+.header-left .subtitle { font-size: 10px; font-weight: 500; color: #444; }
+.header-right { text-align: right; font-size: 9px; color: #555; line-height: 1.7; }
+.header-right strong { color: #1a1a1a; }
+.section { margin-bottom: 8px; }
+.section-title { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #1a1a1a; margin-bottom: 5px; padding-bottom: 2px; border-bottom: 1px solid #ddd; }
+.summary { font-size: 9px; color: #333; line-height: 1.45; }
+.exp-item { margin-bottom: 7px; }
+.exp-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; }
+.exp-title { font-size: 9.5px; font-weight: 700; }
+.exp-date { font-size: 9px; color: #777; white-space: nowrap; }
+.exp-company { font-size: 9px; color: #555; margin-bottom: 4px; }
+.exp-list { list-style: none; padding: 0; }
+.exp-list li { padding-left: 12px; position: relative; margin-bottom: 2px; font-size: 9px; color: #333; }
+.exp-list li::before { content: ''; position: absolute; left: 0; top: 6px; width: 4px; height: 4px; background: #1a1a1a; border-radius: 50%; }
+.exp-tech { font-size: 8px; color: #777; margin-top: 3px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.edu-item { margin-bottom: 6px; }
+.edu-title { font-size: 9px; font-weight: 600; }
+.edu-school { font-size: 8.5px; color: #555; }
+.edu-date { font-size: 8px; color: #888; }
+.skill-group h4 { font-size: 8.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #555; margin-bottom: 4px; }
+.skill-group p { font-size: 9px; color: #333; line-height: 1.6; }
+.proj-item { margin-bottom: 4px; }
+.proj-name { font-weight: 600; font-size: 9.5px; }
+.proj-desc { font-size: 8.5px; color: #555; }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <div class="header-left">
+        <h1>Jesus Daniel Sanchez Rueda</h1>
+        <div class="subtitle">Ingeniero de Soluciones y Desarrollador Full-Stack</div>
+    </div>
+    <div class="header-right">
+        <strong>hola@jdsanchez.dev</strong><br>
+        jdsanchez.dev<br>
+        +57 321 757 0812<br>
+        Yopal, Colombia (GMT-5)<br>
+        linkedin.com/in/danielsanch
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Perfil Profesional</div>
+    <p class="summary">
+        Ingeniero Electr&oacute;nico y desarrollador full-stack potenciado por IA con 4+ a&ntilde;os de experiencia construyendo sistemas en producci&oacute;n para empresas estadounidenses. Conecto hardware y software &mdash; desde dise&ntilde;ar infraestructura de servidores empresariales con HP Enterprise y Cloudflare Zero Trust, hasta construir plataformas web completas, sistemas LMS y herramientas de automatizaci&oacute;n con IA.
+    </p>
+</div>
+
+<div class="section">
+    <div class="section-title">Experiencia</div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Ingeniero de Soluciones y Desarrollador Full-Stack</span>
+            <span class="exp-date">May 2022 - Presente</span>
+        </div>
+        <div class="exp-company">Smart Finishes LLC | Orlando, FL (Remoto desde Colombia)</div>
+        <ul class="exp-list">
+            <li>Dise&ntilde;&eacute; e implement&eacute; infraestructura de virtualizaci&oacute;n empresarial: 3x HP Enterprise DL380, Windows Server 2022, virtualizaci&oacute;n por sesiones RDS</li>
+            <li>Implement&eacute; seguridad Cloudflare Zero Trust, migrando la empresa de TeamViewer/AnyDesk a trabajo remoto empresarial</li>
+            <li>Constru&iacute; una plataforma LMS completa (Smart Finishes Hub) con cursos, quizzes, certificaciones, ranking con gamificaci&oacute;n y dashboards administrativos</li>
+            <li>Desarroll&eacute; un procesador automatizado de licitaciones con integraci&oacute;n de Gemini AI</li>
+            <li>Cre&eacute; &quot;Revision MarIA&quot; &mdash; un auditor de proyectos de arquitectura con IA que detecta errores en estimados de pisos</li>
+            <li>Constru&iacute; un sistema de anal&iacute;tica de productividad conectando Trello API a Power BI con sistema de bonificaciones</li>
+            <li>Administraci&oacute;n de UPS de respaldo de 6kW y redes</li>
+        </ul>
+        <div class="exp-tech">Tech: JavaScript, React, Node.js, Firebase, Google Apps Script, Windows Server 2022, Cloudflare Zero Trust, Power BI, Trello API, Gemini AI</div>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Cofundador y Desarrollador Full-Stack</span>
+            <span class="exp-date">Nov 2022 - Presente</span>
+        </div>
+        <div class="exp-company">Berlin Artesan&iacute;as | Yopal, Colombia</div>
+        <ul class="exp-list">
+            <li>Constru&iacute; la plataforma e-commerce completa (berlinartesanias.com) con cat&aacute;logo, carrito, panel admin con anal&iacute;ticas, cotizador con IA y SEO</li>
+            <li>Liderando operaciones del negocio: producci&oacute;n, control de calidad, marketing y atenci&oacute;n al cliente</li>
+            <li>Desarroll&eacute; identidad de marca y presencia digital desde cero</li>
+        </ul>
+        <div class="exp-tech">Tech: JavaScript, Firebase, HTML/CSS, CorelDRAW, Corte L&aacute;ser</div>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Desarrollador Full-Stack</span>
+            <span class="exp-date">Nov 2021 - May 2022</span>
+        </div>
+        <div class="exp-company">SoftBit S.A.S | Colombia (Remoto)</div>
+        <ul class="exp-list">
+            <li>Desarrollo de m&oacute;dulos web para gesti&oacute;n de PQRS, cotizaciones y solicitudes de servicio</li>
+            <li>Frontend con Angular y Angular Material, backend con C# y .NET Core 2.1</li>
+            <li>Gesti&oacute;n de bases de datos con Microsoft SQL Server</li>
+        </ul>
+        <div class="exp-tech">Tech: Angular, C#, .NET Core 2.1, Microsoft SQL Server, HTML, CSS</div>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Practicante de Ingenier&iacute;a Biom&eacute;dica</span>
+            <span class="exp-date">Abr 2021 - Dic 2021</span>
+        </div>
+        <div class="exp-company">Biometron SAS | Sogamoso, Colombia</div>
+        <ul class="exp-list">
+            <li>Calibraci&oacute;n y mantenimiento de equipos m&eacute;dicos hospitalarios</li>
+            <li>Mantenimiento preventivo y correctivo de dispositivos m&eacute;dicos</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Proyectos Clave</div>
+    <div class="proj-item">
+        <span class="proj-name">SaldoReal</span> &mdash; <span class="proj-desc">App de finanzas personales para rastrear cuentas, gastos y saldos. En vivo en saldoreal-3b07d.web.app (React, Firebase)</span>
+    </div>
+    <div class="proj-item">
+        <span class="proj-name">Smart Finishes Hub</span> &mdash; <span class="proj-desc">LMS completo con cursos, quizzes, certificaciones y rankings gamificados. Para empresa de pisos en EE.UU. (React, Node.js, Firebase)</span>
+    </div>
+    <div class="proj-item">
+        <span class="proj-name">Revision MarIA</span> &mdash; <span class="proj-desc">Auditor con IA que analiza estimados de proyectos de arquitectura, detectando errores de c&aacute;lculo y discrepancias de precios</span>
+    </div>
+</div>
+
+<div class="two-col">
+    <div class="section">
+        <div class="section-title">Educaci&oacute;n</div>
+        <div class="edu-item">
+            <div class="edu-title">Diplomado en Inteligencia de Negocios</div>
+            <div class="edu-school">Pontificia Universidad Javeriana</div>
+            <div class="edu-date">Jul 2023 - Oct 2023</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-title">Ingenier&iacute;a Electr&oacute;nica</div>
+            <div class="edu-school">Universidad Pedag&oacute;gica y Tecnol&oacute;gica de Colombia</div>
+            <div class="edu-date">2016 - 2021</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-title">T&eacute;cnico en Mantenimiento de Equipos de C&oacute;mputo</div>
+            <div class="edu-school">SENA</div>
+            <div class="edu-date">2014 - 2015</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Habilidades</div>
+        <div class="skill-group">
+            <h4>Desarrollo</h4>
+            <p>JavaScript, React, Node.js, Python, HTML/CSS, Firebase, Google Apps Script, REST APIs, Git, Angular, C#</p>
+        </div>
+        <div class="skill-group" style="margin-top:8px;">
+            <h4>Infraestructura</h4>
+            <p>Windows Server 2022, HP Enterprise DL380, Virtualizaci&oacute;n RDS, Cloudflare Zero Trust, Redes</p>
+        </div>
+        <div class="skill-group" style="margin-top:8px;">
+            <h4>IA y Anal&iacute;tica</h4>
+            <p>Claude AI, Gemini AI, Prompt Engineering, Power BI, Trello API, Automatizaci&oacute;n</p>
+        </div>
+        <div class="skill-group" style="margin-top:8px;">
+            <h4>Idiomas</h4>
+            <p>Espa&ntilde;ol (Nativo), Ingl&eacute;s (Profesional Escrito / T&eacute;cnico)</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

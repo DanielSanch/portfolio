@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jesus Daniel Sanchez Rueda - Resume</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+@page { size: A4; margin: 0; }
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+    background: #ffffff;
+    width: 210mm;
+    height: 296mm;
+    margin: 0 auto;
+    padding: 18px 30px;
+    font-size: 8.5px;
+    line-height: 1.38;
+    overflow: hidden;
+}
+a { color: #1a1a1a; text-decoration: none; }
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #1a1a1a;
+}
+.header-left h1 {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 2px;
+}
+.header-left .subtitle {
+    font-size: 10px;
+    font-weight: 500;
+    color: #444;
+}
+.header-right {
+    text-align: right;
+    font-size: 9px;
+    color: #555;
+    line-height: 1.7;
+}
+.header-right a { color: #555; }
+.header-right strong { color: #1a1a1a; }
+
+/* Sections */
+.section {
+    margin-bottom: 8px;
+}
+.section-title {
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Summary */
+.summary {
+    font-size: 9px;
+    color: #333;
+    line-height: 1.45;
+}
+
+/* Experience */
+.exp-item {
+    margin-bottom: 7px;
+}
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2px;
+}
+.exp-title {
+    font-size: 9.5px;
+    font-weight: 700;
+}
+.exp-date {
+    font-size: 9px;
+    color: #777;
+    white-space: nowrap;
+}
+.exp-company {
+    font-size: 9px;
+    color: #555;
+    margin-bottom: 4px;
+}
+.exp-list {
+    list-style: none;
+    padding: 0;
+}
+.exp-list li {
+    padding-left: 12px;
+    position: relative;
+    margin-bottom: 2px;
+    font-size: 9px;
+    color: #333;
+}
+.exp-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 4px;
+    height: 4px;
+    background: #1a1a1a;
+    border-radius: 50%;
+}
+.exp-tech {
+    font-size: 8px;
+    color: #777;
+    margin-top: 3px;
+}
+
+/* Two columns */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Education */
+.edu-item {
+    margin-bottom: 6px;
+}
+.edu-title {
+    font-size: 9px;
+    font-weight: 600;
+}
+.edu-school {
+    font-size: 8.5px;
+    color: #555;
+}
+.edu-date {
+    font-size: 8px;
+    color: #888;
+}
+
+/* Skills */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+}
+.skill-group h4 {
+    font-size: 8.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #555;
+    margin-bottom: 4px;
+}
+.skill-group p {
+    font-size: 9px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Projects */
+.proj-item {
+    margin-bottom: 4px;
+}
+.proj-name {
+    font-weight: 600;
+    font-size: 9.5px;
+}
+.proj-desc {
+    font-size: 8.5px;
+    color: #555;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+    <div class="header-left">
+        <h1>Jesus Daniel Sanchez Rueda</h1>
+        <div class="subtitle">Solutions Engineer & AI-Augmented Full-Stack Developer</div>
+    </div>
+    <div class="header-right">
+        <strong>hola@jdsanchez.dev</strong><br>
+        jdsanchez.dev<br>
+        +57 321 757 0812<br>
+        Yopal, Colombia (GMT-5)<br>
+        linkedin.com/in/danielsanch
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Professional Summary</div>
+    <p class="summary">
+        Electronic Engineer and AI-augmented full-stack developer with 4+ years of experience building production systems for US-based companies. I bridge hardware and software — from designing enterprise server infrastructure with HP Enterprise servers and Cloudflare Zero Trust, to building complete web platforms, LMS systems, and AI-powered automation tools. I architect solutions, orchestrate AI tools, and deliver at 10x speed.
+    </p>
+</div>
+
+<div class="section">
+    <div class="section-title">Experience</div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Solutions Engineer & Full-Stack Developer</span>
+            <span class="exp-date">May 2022 - Present</span>
+        </div>
+        <div class="exp-company">Smart Finishes LLC | Orlando, FL (Remote from Colombia)</div>
+        <ul class="exp-list">
+            <li>Designed and deployed enterprise virtualization infrastructure: 3x HP Enterprise DL380, Windows Server 2022, RDS session-based virtualization</li>
+            <li>Implemented Cloudflare Zero Trust security, migrating the company from TeamViewer/AnyDesk to enterprise-grade remote work</li>
+            <li>Built a complete LMS platform (Smart Finishes Hub) with courses, quizzes, certifications, employee ranking with gamification, and admin dashboards</li>
+            <li>Developed an automated Bid Processor with Gemini AI integration for construction bid analysis</li>
+            <li>Created "Revision MarIA" — an AI-powered architecture project auditor that detects errors in flooring estimates</li>
+            <li>Built a productivity analytics system connecting Trello API to Power BI dashboards with a points-based bonus system</li>
+            <li>Managed 6kW UPS backup system and network administration</li>
+        </ul>
+        <div class="exp-tech">Tech: JavaScript, React, Node.js, Firebase, Google Apps Script, Windows Server 2022, Cloudflare Zero Trust, Power BI, Trello API, Gemini AI</div>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Cofounder & Full-Stack Developer</span>
+            <span class="exp-date">Nov 2022 - Present</span>
+        </div>
+        <div class="exp-company">Berlin Artesanias | Yopal, Colombia</div>
+        <ul class="exp-list">
+            <li>Built the full e-commerce platform (berlinartesanias.com) including product catalog, shopping cart, admin dashboard with analytics, AI-powered quote calculator, and SEO optimization</li>
+            <li>Leading all business operations: production, quality control, marketing, and customer service</li>
+            <li>Developed brand identity and digital presence from scratch</li>
+        </ul>
+        <div class="exp-tech">Tech: JavaScript, Firebase, HTML/CSS, CorelDRAW, Laser Cutting</div>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Full-Stack Developer</span>
+            <span class="exp-date">Nov 2021 - May 2022</span>
+        </div>
+        <div class="exp-company">SoftBit S.A.S | Colombia (Remote)</div>
+        <ul class="exp-list">
+            <li>Developed web modules for PQRS management, quotes, and service request systems</li>
+            <li>Built frontend with Angular and Angular Material, backend with C# and .NET Core 2.1</li>
+            <li>Managed databases with Microsoft SQL Server</li>
+        </ul>
+        <div class="exp-tech">Tech: Angular, C#, .NET Core 2.1, Microsoft SQL Server, HTML, CSS</div>
+    </div>
+
+    <div class="exp-item">
+        <div class="exp-header">
+            <span class="exp-title">Biomedical Engineering Intern</span>
+            <span class="exp-date">Apr 2021 - Dec 2021</span>
+        </div>
+        <div class="exp-company">Biometron SAS | Sogamoso, Colombia</div>
+        <ul class="exp-list">
+            <li>Calibration and maintenance of hospital medical equipment</li>
+            <li>Preventive and corrective maintenance of medical devices</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">Key Projects</div>
+    <div class="proj-item">
+        <span class="proj-name">SaldoReal</span> — <span class="proj-desc">Public personal finance app for tracking daily accounts, expenses, and balances. Live at saldoreal-3b07d.web.app (React, Firebase)</span>
+    </div>
+    <div class="proj-item">
+        <span class="proj-name">Smart Finishes Hub</span> — <span class="proj-desc">Complete LMS with courses, quizzes, certifications, gamified rankings. Built for a US flooring company (React, Node.js, Firebase)</span>
+    </div>
+    <div class="proj-item">
+        <span class="proj-name">Revision MarIA</span> — <span class="proj-desc">AI-powered auditor that analyzes architecture project estimates, detecting calculation errors and pricing discrepancies</span>
+    </div>
+</div>
+
+<div class="two-col">
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="edu-item">
+            <div class="edu-title">Business Intelligence Diploma</div>
+            <div class="edu-school">Pontificia Universidad Javeriana</div>
+            <div class="edu-date">Jul 2023 - Oct 2023</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-title">B.Sc. Electronic Engineering</div>
+            <div class="edu-school">Universidad Pedagogica y Tecnologica de Colombia</div>
+            <div class="edu-date">2016 - 2021</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-title">Computer Maintenance Technician</div>
+            <div class="edu-school">SENA</div>
+            <div class="edu-date">2014 - 2015</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <div class="skill-group">
+            <h4>Development</h4>
+            <p>JavaScript, React, Node.js, Python, HTML/CSS, Firebase, Google Apps Script, REST APIs, Git, Angular, C#</p>
+        </div>
+        <div class="skill-group" style="margin-top:8px;">
+            <h4>Infrastructure</h4>
+            <p>Windows Server 2022, HP Enterprise DL380, RDS Virtualization, Cloudflare Zero Trust, Networking</p>
+        </div>
+        <div class="skill-group" style="margin-top:8px;">
+            <h4>AI & Analytics</h4>
+            <p>Claude AI, Gemini AI, Prompt Engineering, Power BI, Trello API, Workflow Automation</p>
+        </div>
+        <div class="skill-group" style="margin-top:8px;">
+            <h4>Languages</h4>
+            <p>Spanish (Native), English (Professional Written / Technical)</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
